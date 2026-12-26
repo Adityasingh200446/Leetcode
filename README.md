@@ -116,6 +116,7 @@ A collection of LeetCode questions to ace the coding interview! -
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Adityasingh200446/Leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0076-minimum-window-substring](https://github.com/Adityasingh200446/Leetcode/tree/master/0076-minimum-window-substring) |
+| [0146-lru-cache](https://github.com/Adityasingh200446/Leetcode/tree/master/0146-lru-cache) |
 | [0424-longest-repeating-character-replacement](https://github.com/Adityasingh200446/Leetcode/tree/master/0424-longest-repeating-character-replacement) |
 | [0496-next-greater-element-i](https://github.com/Adityasingh200446/Leetcode/tree/master/0496-next-greater-element-i) |
 | [0904-fruit-into-baskets](https://github.com/Adityasingh200446/Leetcode/tree/master/0904-fruit-into-baskets) |
@@ -133,6 +134,7 @@ A collection of LeetCode questions to ace the coding interview! -
 ## Design
 |  |
 | ------- |
+| [0146-lru-cache](https://github.com/Adityasingh200446/Leetcode/tree/master/0146-lru-cache) |
 | [0155-min-stack](https://github.com/Adityasingh200446/Leetcode/tree/master/0155-min-stack) |
 | [0225-implement-stack-using-queues](https://github.com/Adityasingh200446/Leetcode/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/Adityasingh200446/Leetcode/tree/master/0232-implement-queue-using-stacks) |
@@ -166,4 +168,12 @@ A collection of LeetCode questions to ace the coding interview! -
 |  |
 | ------- |
 | [0085-maximal-rectangle](https://github.com/Adityasingh200446/Leetcode/tree/master/0085-maximal-rectangle) |
+## Linked List
+|  |
+| ------- |
+| [0146-lru-cache](https://github.com/Adityasingh200446/Leetcode/tree/master/0146-lru-cache) |
+## Doubly-Linked List
+|  |
+| ------- |
+| [0146-lru-cache](https://github.com/Adityasingh200446/Leetcode/tree/master/0146-lru-cache) |
 <!---LeetCode Topics End-->
