@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! -
 | [0992-subarrays-with-k-different-integers](https://github.com/Adityasingh200446/Leetcode/tree/master/0992-subarrays-with-k-different-integers) |
 | [1248-count-number-of-nice-subarrays](https://github.com/Adityasingh200446/Leetcode/tree/master/1248-count-number-of-nice-subarrays) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/Adityasingh200446/Leetcode/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Adityasingh200446/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/Adityasingh200446/Leetcode/tree/master/2104-sum-of-subarray-ranges) |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/Adityasingh200446/Leetcode/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 ## Greedy
@@ -80,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! -
 | [0402-remove-k-digits](https://github.com/Adityasingh200446/Leetcode/tree/master/0402-remove-k-digits) |
 | [0424-longest-repeating-character-replacement](https://github.com/Adityasingh200446/Leetcode/tree/master/0424-longest-repeating-character-replacement) |
 | [0678-valid-parenthesis-string](https://github.com/Adityasingh200446/Leetcode/tree/master/0678-valid-parenthesis-string) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Adityasingh200446/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Stack
 |  |
 | ------- |
@@ -128,6 +130,7 @@ A collection of LeetCode questions to ace the coding interview! -
 | [0930-binary-subarrays-with-sum](https://github.com/Adityasingh200446/Leetcode/tree/master/0930-binary-subarrays-with-sum) |
 | [0992-subarrays-with-k-different-integers](https://github.com/Adityasingh200446/Leetcode/tree/master/0992-subarrays-with-k-different-integers) |
 | [1248-count-number-of-nice-subarrays](https://github.com/Adityasingh200446/Leetcode/tree/master/1248-count-number-of-nice-subarrays) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Adityasingh200446/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Math
 |  |
 | ------- |
@@ -136,6 +139,7 @@ A collection of LeetCode questions to ace the coding interview! -
 |  |
 | ------- |
 | [0992-subarrays-with-k-different-integers](https://github.com/Adityasingh200446/Leetcode/tree/master/0992-subarrays-with-k-different-integers) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Adityasingh200446/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Design
 |  |
 | ------- |
