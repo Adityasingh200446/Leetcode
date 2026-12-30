@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! -
 | [0435-non-overlapping-intervals](https://github.com/Adityasingh200446/Leetcode/tree/master/0435-non-overlapping-intervals) |
 | [0496-next-greater-element-i](https://github.com/Adityasingh200446/Leetcode/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/Adityasingh200446/Leetcode/tree/master/0503-next-greater-element-ii) |
+| [0560-subarray-sum-equals-k](https://github.com/Adityasingh200446/Leetcode/tree/master/0560-subarray-sum-equals-k) |
 | [0860-lemonade-change](https://github.com/Adityasingh200446/Leetcode/tree/master/0860-lemonade-change) |
 | [0904-fruit-into-baskets](https://github.com/Adityasingh200446/Leetcode/tree/master/0904-fruit-into-baskets) |
 | [0907-sum-of-subarray-minimums](https://github.com/Adityasingh200446/Leetcode/tree/master/0907-sum-of-subarray-minimums) |
@@ -65,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! -
 ## Prefix Sum
 |  |
 | ------- |
+| [0560-subarray-sum-equals-k](https://github.com/Adityasingh200446/Leetcode/tree/master/0560-subarray-sum-equals-k) |
 | [0930-binary-subarrays-with-sum](https://github.com/Adityasingh200446/Leetcode/tree/master/0930-binary-subarrays-with-sum) |
 | [1248-count-number-of-nice-subarrays](https://github.com/Adityasingh200446/Leetcode/tree/master/1248-count-number-of-nice-subarrays) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/Adityasingh200446/Leetcode/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
@@ -120,6 +122,7 @@ A collection of LeetCode questions to ace the coding interview! -
 | [0146-lru-cache](https://github.com/Adityasingh200446/Leetcode/tree/master/0146-lru-cache) |
 | [0424-longest-repeating-character-replacement](https://github.com/Adityasingh200446/Leetcode/tree/master/0424-longest-repeating-character-replacement) |
 | [0496-next-greater-element-i](https://github.com/Adityasingh200446/Leetcode/tree/master/0496-next-greater-element-i) |
+| [0560-subarray-sum-equals-k](https://github.com/Adityasingh200446/Leetcode/tree/master/0560-subarray-sum-equals-k) |
 | [0904-fruit-into-baskets](https://github.com/Adityasingh200446/Leetcode/tree/master/0904-fruit-into-baskets) |
 | [0930-binary-subarrays-with-sum](https://github.com/Adityasingh200446/Leetcode/tree/master/0930-binary-subarrays-with-sum) |
 | [0992-subarrays-with-k-different-integers](https://github.com/Adityasingh200446/Leetcode/tree/master/0992-subarrays-with-k-different-integers) |
